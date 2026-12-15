@@ -31,16 +31,17 @@
           }
         },
         "serve": {
-          "builder": "@angular-devkit/build-angular:dev-server",
-          "configurations": {
-            "production": {
-              "buildTarget": "pls-app:build:production"
-            },
-            "development": {
-              "buildTarget": "pls-app:build"
-            }
-          }
-        }
+  "builder": "@angular-devkit/build-angular:dev-server",
+  "configurations": {
+    "production": {
+      "buildTarget": "pls-app:build:production"
+    },
+    "development": {
+      "buildTarget": "pls-app:build"
+    }
+  },
+  "defaultConfiguration": "development"
+}
       }
     }
   }
