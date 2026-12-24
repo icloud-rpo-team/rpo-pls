@@ -55,7 +55,7 @@ import { HeaderComponent, SidebarComponent, SidebarMenuItem } from 'shared-ui';
       min-height: 100vh;
       background: #f4f6fb;
       color: #172033;
-      font-family: Arial, sans-serif;
+      font-family: Arial, sans-serif, monoton;
     }
 
     .main-layout {
